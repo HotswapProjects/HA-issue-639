@@ -1,0 +1,5 @@
+my:
+  property:
+    upload:
+      allowed-media-types:
+        - text/plain
